@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/aditichaudhary05/LeetCode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/aditichaudhary05/LeetCode/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/aditichaudhary05/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/aditichaudhary05/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/aditichaudhary05/LeetCode/tree/master/0493-reverse-pairs) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aditichaudhary05/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/aditichaudhary05/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/aditichaudhary05/LeetCode/tree/master/0290-word-pattern) |
+| [0349-intersection-of-two-arrays](https://github.com/aditichaudhary05/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/aditichaudhary05/LeetCode/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/aditichaudhary05/LeetCode/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/aditichaudhary05/LeetCode/tree/master/0451-sort-characters-by-frequency) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/aditichaudhary05/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/aditichaudhary05/LeetCode/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/aditichaudhary05/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/aditichaudhary05/LeetCode/tree/master/0392-is-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/aditichaudhary05/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aditichaudhary05/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -131,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/aditichaudhary05/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/aditichaudhary05/LeetCode/tree/master/0493-reverse-pairs) |
 ## Bit Manipulation
 |  |
@@ -148,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/aditichaudhary05/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/aditichaudhary05/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/aditichaudhary05/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/aditichaudhary05/LeetCode/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/aditichaudhary05/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 ## Divide and Conquer
