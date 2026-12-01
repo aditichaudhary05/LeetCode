@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/aditichaudhary05/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/aditichaudhary05/LeetCode/tree/master/0204-count-primes) |
+| [0217-contains-duplicate](https://github.com/aditichaudhary05/LeetCode/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/aditichaudhary05/LeetCode/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/aditichaudhary05/LeetCode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/aditichaudhary05/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/aditichaudhary05/LeetCode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/aditichaudhary05/LeetCode/tree/master/0205-isomorphic-strings) |
+| [0217-contains-duplicate](https://github.com/aditichaudhary05/LeetCode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/aditichaudhary05/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/aditichaudhary05/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/aditichaudhary05/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/aditichaudhary05/LeetCode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/aditichaudhary05/LeetCode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/aditichaudhary05/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/aditichaudhary05/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
