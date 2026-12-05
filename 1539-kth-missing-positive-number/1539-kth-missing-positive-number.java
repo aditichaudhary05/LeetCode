@@ -1,23 +1,23 @@
 class Solution {
     public int findKthPositive(int[] arr, int k) {
 
-        ArrayList<Integer> missing = new ArrayList<>();
+        int low = 0;
+        int high = arr.length - 1;
 
-        int num = 1;
-        int j = 0;
+        while(low <= high) {
 
-        while(missing.size() < k) {
+            int mid = low + (high - low) / 2;
 
-            if(j < arr.length && arr[j] == num) {
-                j++;
+            int missing = arr[mid] - (mid + 1);
+
+            if(missing < k) {
+                low = mid + 1;
             }
             else {
-                missing.add(num);
+                high = mid - 1;
             }
-
-            num++;
         }
 
-        return missing.get(k - 1);
+        return k + high + 1;
     }
 }
