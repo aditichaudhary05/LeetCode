@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/aditichaudhary05/LeetCode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/aditichaudhary05/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0507-perfect-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aditichaudhary05/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/aditichaudhary05/LeetCode/tree/master/1903-largest-odd-number-in-string) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/aditichaudhary05/LeetCode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/aditichaudhary05/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0367-valid-perfect-square](https://github.com/aditichaudhary05/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/aditichaudhary05/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
 | [0493-reverse-pairs](https://github.com/aditichaudhary05/LeetCode/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
