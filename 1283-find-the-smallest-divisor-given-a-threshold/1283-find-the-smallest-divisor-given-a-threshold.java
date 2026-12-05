@@ -4,7 +4,6 @@ class Solution {
         int low = 1;
         int high = 0;
 
-        // Find maximum element
         for(int num : nums){
             high = Math.max(high, num);
         }
@@ -13,11 +12,10 @@ class Solution {
 
             int mid = low + (high - low) / 2;
 
-            double sum = 0;
+            int sum = 0;
 
-            // Calculate sum using current divisor
-            for(int i = 0; i < nums.length; i++){
-                sum += Math.ceil((double) nums[i] / mid);
+            for(int num : nums){
+                sum += (num + mid - 1) / mid;
             }
 
             if(sum <= threshold){
