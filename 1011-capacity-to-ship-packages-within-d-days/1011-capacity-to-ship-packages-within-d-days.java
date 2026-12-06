@@ -26,6 +26,7 @@ class Solution {
                     requiredDays++;
                     currentWeight = weights[i];
                 }
+                if(requiredDays > days) break;
             }
 
             if(requiredDays <= days) {
