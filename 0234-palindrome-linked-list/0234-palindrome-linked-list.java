@@ -10,28 +10,38 @@
  */
 class Solution {
     public boolean isPalindrome(ListNode head) {
-
-        ArrayList<Integer> list = new ArrayList<>();
-
-        ListNode temp = head;
-
-        while(temp != null) {
-            list.add(temp.val);
-            temp = temp.next;
+        if(head == null) {
+            return true;
         }
+        if(head.next == null) return true;
+        ListNode slow=head;
+        ListNode fast=head;
 
-        int left = 0;
-        int right = list.size() - 1;
+        while(fast!=null && fast.next!=null){
+            slow=slow.next;
+            fast=fast.next.next;
+        }
+        ListNode prev = null;
+        ListNode curr = slow;
 
-        while(left < right) {
-            if(!list.get(left).equals(list.get(right))) {
+        while(curr != null) {
+            ListNode front = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = front;
+        }
+        ListNode first = head;
+        ListNode second = prev;
+
+        while(second != null) {
+            if(first.val != second.val) {
                 return false;
             }
 
-            left++;
-            right--;
+            first = first.next;
+            second = second.next;
         }
 
-        return true;
+        return true; 
     }
 }
