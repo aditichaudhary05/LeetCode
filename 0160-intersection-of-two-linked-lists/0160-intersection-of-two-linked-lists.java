@@ -11,21 +11,25 @@
  */
 public class Solution {
     public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
-        HashMap<ListNode, Integer> map = new HashMap<>();
-        int index=0;
-        ListNode temp=headA;
-        while(temp!=null){
-            map.put(temp, index);
-            index++;
-            temp = temp.next;
-        }
-        temp=headB;
-        while(temp!=null){
-            if(map.containsKey(temp)) {
-                return temp;
+
+        ListNode a = headA;
+        ListNode b = headB;
+
+        while(a != b) {
+
+            if(a == null) {
+                a = headB;
+            } else {
+                a = a.next;
             }
-            temp=temp.next;
-            
-        }return null;
+
+            if(b == null) {
+                b = headA;
+            } else {
+                b = b.next;
+            }
+        }
+
+        return a;
     }
 }
