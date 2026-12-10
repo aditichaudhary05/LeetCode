@@ -14,8 +14,6 @@ class Solution {
         if(head == null || head.next == null) {
             return null;
         }
-
-        ListNode temp=head;
         ListNode slow=head;
         ListNode fast=head;
         ListNode prev = null;
