@@ -8,38 +8,31 @@
  *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
  * }
  */
-import java.util.HashMap;
-
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
 
-        HashMap<Integer, Integer> map = new HashMap<>();
-
-        ListNode temp = head;
-
-        // Step 1: Count frequency of each value
-        while (temp != null) {
-            map.put(temp.val, map.getOrDefault(temp.val, 0) + 1);
-            temp = temp.next;
-        }
-
-        // Step 2: Create the resulting linked list
         ListNode dummy = new ListNode(-1);
-        ListNode curr = dummy;
+        dummy.next = head;
 
-        temp = head;
+        ListNode prev = dummy;
+        ListNode curr = head;
 
-        while (temp != null) {
+        while (curr != null) {
 
-            if (map.get(temp.val) == 1) {
-                curr.next = temp;
-                curr = curr.next;
+            if (curr.next != null && curr.val == curr.next.val) {
+
+                while (curr.next != null && curr.val == curr.next.val) {
+                    curr = curr.next;
+                }
+
+                prev.next = curr.next;
+            }
+            else {
+                prev = prev.next;
             }
 
-            temp = temp.next;
+            curr = curr.next;
         }
-
-        curr.next = null;
 
         return dummy.next;
     }
