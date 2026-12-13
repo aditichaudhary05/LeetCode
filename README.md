@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/aditichaudhary05/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/aditichaudhary05/LeetCode/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/aditichaudhary05/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/aditichaudhary05/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0507-perfect-number) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/aditichaudhary05/LeetCode/tree/master/0078-subsets) |
+| [0231-power-of-two](https://github.com/aditichaudhary05/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/aditichaudhary05/LeetCode/tree/master/0389-find-the-difference) |
 ## Sorting
@@ -422,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/aditichaudhary05/LeetCode/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/aditichaudhary05/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/aditichaudhary05/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/aditichaudhary05/LeetCode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/aditichaudhary05/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/aditichaudhary05/LeetCode/tree/master/1922-count-good-numbers) |
