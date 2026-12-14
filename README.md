@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/aditichaudhary05/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/aditichaudhary05/LeetCode/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/aditichaudhary05/LeetCode/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/aditichaudhary05/LeetCode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/aditichaudhary05/LeetCode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/aditichaudhary05/LeetCode/tree/master/0069-sqrtx) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/aditichaudhary05/LeetCode/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/aditichaudhary05/LeetCode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/aditichaudhary05/LeetCode/tree/master/0137-single-number-ii) |
