@@ -1,23 +1,21 @@
+import java.util.Arrays;
+
 class Solution {
     public int singleNumber(int[] nums) {
 
-        int ans = 0;
+        Arrays.sort(nums);
 
-        for (int i = 0; i < 32; i++) {
+        int i = 0;
 
-            int count = 0;
+        while (i < nums.length - 2) {
 
-            for (int num : nums) {
-                if ((num & (1 << i)) != 0) {
-                    count++;
-                }
+            if (nums[i] != nums[i + 1]) {
+                return nums[i];
             }
 
-            if (count % 3 != 0) {
-                ans = ans | (1 << i);
-            }
+            i += 3;
         }
 
-        return ans;
+        return nums[nums.length - 1];
     }
 }
