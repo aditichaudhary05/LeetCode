@@ -1,22 +1,28 @@
 class Solution {
     public int maxScore(int[] cardPoints, int k) {
+
+        int n = cardPoints.length;
         int currentSum = 0;
 
-for (int i = 0; i < k; i++) {
-    currentSum += cardPoints[i];
-}
+        // Initially take all k cards from the left
+        for (int i = 0; i < k; i++) {
+            currentSum += cardPoints[i];
+        }
 
-int maxSum = currentSum;
+        int maxSum = currentSum;
+        int right = n - 1;
 
-for (int i = 0; i < k; i++) {
+        // Replace left cards with right cards
+        for (int i = k - 1; i >= 0; i--) {
 
-    currentSum -= cardPoints[k - 1 - i];
+            currentSum -= cardPoints[i];
+            currentSum += cardPoints[right];
 
-    currentSum += cardPoints[cardPoints.length - 1 - i];
+            right--;
 
-    maxSum = Math.max(maxSum, currentSum);
-}
+            maxSum = Math.max(maxSum, currentSum);
+        }
 
-return maxSum;
+        return maxSum;
     }
 }
