@@ -1,28 +1,30 @@
+import java.util.*;
+
 class Solution {
     public int lengthOfLongestSubstring(String s) {
 
+        HashSet<Character> set = new HashSet<>();
+
+        int l = 0;
+        int r = 0;
         int maxLength = 0;
 
-        for(int i = 0; i < s.length(); i++) {
+        while (r < s.length()) {
 
-            StringBuilder sb = new StringBuilder("");
-
-            for(int j = i; j < s.length(); j++) {
-
-                if(sb.indexOf(String.valueOf(s.charAt(j))) != -1) {
-                    
-                    // Duplicate found
-                    
-                    break;
-
-                } else {
-
-                    sb.append(s.charAt(j));
-
-                }
-
-                maxLength = Math.max(maxLength, sb.length());
+            // If duplicate exists, shrink the window
+            while (set.contains(s.charAt(r))) {
+                set.remove(s.charAt(l));
+                l++;
             }
+
+            // Add the current character
+            set.add(s.charAt(r));
+
+            // Update maximum window length
+            maxLength = Math.max(maxLength, r - l + 1);
+
+            // Expand the window
+            r++;
         }
 
         return maxLength;
