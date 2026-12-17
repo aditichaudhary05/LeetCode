@@ -1,19 +1,30 @@
+import java.util.*;
+
 class Solution {
     public int lengthOfLongestSubstring(String s) {
 
-        int[] lastSeen = new int[128];
+        HashSet<Character> set = new HashSet<>();
+
         int l = 0;
+        int r = 0;
         int maxLength = 0;
 
-        for (int r = 0; r < s.length(); r++) {
+        while (r < s.length()) {
 
-            char ch = s.charAt(r);
+            // If duplicate exists, shrink the window
+            while (set.contains(s.charAt(r))) {
+                set.remove(s.charAt(l));
+                l++;
+            }
 
-            l = Math.max(l, lastSeen[ch]);
+            // Add the current character
+            set.add(s.charAt(r));
 
+            // Update maximum window length
             maxLength = Math.max(maxLength, r - l + 1);
 
-            lastSeen[ch] = r + 1;
+            // Expand the window
+            r++;
         }
 
         return maxLength;
