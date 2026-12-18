@@ -3,7 +3,7 @@ class Solution {
 
         HashMap<Character, Integer> map = new HashMap<>();
 
-        int left = 0, maxFreq = 0, maxLen = 0;
+        int left = 0, maxFreq = 0;
 
         for(int right = 0; right < s.length(); right++) {
 
@@ -13,7 +13,7 @@ class Solution {
 
             maxFreq = Math.max(maxFreq, map.get(ch));
 
-            while((right - left + 1) - maxFreq > k) {
+            if((right - left + 1) - maxFreq > k) {
 
                 char leftChar = s.charAt(left);
 
@@ -21,10 +21,8 @@ class Solution {
 
                 left++;
             }
-
-            maxLen = Math.max(maxLen, right - left + 1);
         }
 
-        return maxLen;
+        return s.length() - left;
     }
 }
