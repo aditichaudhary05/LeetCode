@@ -6,16 +6,13 @@ class Solution {
 
         for (int i = 0; i < nums.length; i++) {
 
-            // If the number already exists in the window
             if (set.contains(nums[i])) {
                 return true;
             }
 
-            // Add current number
             set.add(nums[i]);
 
-            // Maintain a window of size at most k
-            if (set.size() > k) {
+            if (i >= k) {
                 set.remove(nums[i - k]);
             }
         }
