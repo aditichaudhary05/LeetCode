@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/aditichaudhary05/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2239-find-closest-number-to-zero](https://github.com/aditichaudhary05/LeetCode/tree/master/2239-find-closest-number-to-zero) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aditichaudhary05/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [2537-count-the-number-of-good-subarrays](https://github.com/aditichaudhary05/LeetCode/tree/master/2537-count-the-number-of-good-subarrays) |
 ## Math
 |  |
 | ------- |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/aditichaudhary05/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/aditichaudhary05/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/aditichaudhary05/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2537-count-the-number-of-good-subarrays](https://github.com/aditichaudhary05/LeetCode/tree/master/2537-count-the-number-of-good-subarrays) |
 ## Simulation
 |  |
 | ------- |
@@ -565,4 +567,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/aditichaudhary05/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aditichaudhary05/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/aditichaudhary05/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2537-count-the-number-of-good-subarrays](https://github.com/aditichaudhary05/LeetCode/tree/master/2537-count-the-number-of-good-subarrays) |
 <!---LeetCode Topics End-->
