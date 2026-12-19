@@ -4,22 +4,29 @@ class Solution {
         HashMap<Integer, Integer> map = new HashMap<>();
 
         int l = 0;
-        long pairs = 0;
-        long count = 0;
+        long pairs = 0, count = 0;
 
         for (int r = 0; r < nums.length; r++) {
 
-            pairs += map.getOrDefault(nums[r], 0);
-            map.put(nums[r], map.getOrDefault(nums[r], 0) + 1);
+            int freq = map.getOrDefault(nums[r], 0);
+
+            pairs += freq;
+            map.put(nums[r], freq + 1);
 
             while (pairs >= k) {
 
                 count += nums.length - r;
 
-                map.put(nums[l], map.get(nums[l]) - 1);
-                pairs -= map.get(nums[l]);
+                int left = nums[l++];
+                int leftFreq = map.get(left);
 
-                l++;
+                pairs -= leftFreq - 1;
+
+                if (leftFreq == 1) {
+                    map.remove(left);
+                } else {
+                    map.put(left, leftFreq - 1);
+                }
             }
         }
 
