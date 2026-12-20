@@ -2,32 +2,40 @@ import java.util.*;
 
 class MyStack {
 
-    Queue<Integer> q;
+    Queue<Integer> q1;
+    Queue<Integer> q2;
 
     public MyStack() {
-        q = new ArrayDeque<>();
+        q1 = new LinkedList<>();
+        q2 = new LinkedList<>();
     }
 
     public void push(int x) {
 
-        q.offer(x);
+        // Add new element to q2
+        q2.offer(x);
 
-        // Move all previous elements behind the new element
-        for (int i = 0; i < q.size() - 1; i++) {
-            q.offer(q.poll());
+        // Move all elements from q1 to q2
+        while (!q1.isEmpty()) {
+            q2.offer(q1.poll());
         }
+
+        // Swap q1 and q2
+        Queue<Integer> temp = q1;
+        q1 = q2;
+        q2 = temp;
     }
 
     public int pop() {
-        return q.poll();
+        return q1.poll();
     }
 
     public int top() {
-        return q.peek();
+        return q1.peek();
     }
 
     public boolean empty() {
-        return q.isEmpty();
+        return q1.isEmpty();
     }
 }
 /**
