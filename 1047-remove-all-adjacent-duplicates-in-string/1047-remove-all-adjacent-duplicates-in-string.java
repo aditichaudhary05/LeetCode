@@ -1,20 +1,21 @@
 class Solution {
     public String removeDuplicates(String s) {
 
-        StringBuilder sb = new StringBuilder();
+        char[] arr = new char[s.length()];
+        int top = -1;
 
         for (int i = 0; i < s.length(); i++) {
 
             char ch = s.charAt(i);
 
-            if (sb.length() > 0 && sb.charAt(sb.length() - 1) == ch) {
-                sb.deleteCharAt(sb.length() - 1);
+            if (top >= 0 && arr[top] == ch) {
+                top--;
             }
             else {
-                sb.append(ch);
+                arr[++top] = ch;
             }
         }
 
-        return sb.toString();
+        return new String(arr, 0, top + 1);
     }
 }
