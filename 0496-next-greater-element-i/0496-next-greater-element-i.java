@@ -4,6 +4,7 @@ class Solution {
         ArrayDeque<Integer> stack = new ArrayDeque<>();
         HashMap<Integer, Integer> map = new HashMap<>();
 
+        // Find next greater elements in nums2
         for (int num : nums2) {
 
             while (!stack.isEmpty() && stack.peek() < num) {
@@ -13,6 +14,7 @@ class Solution {
             stack.push(num);
         }
 
+        // Build the result for nums1
         int[] res = new int[nums1.length];
 
         for (int i = 0; i < nums1.length; i++) {
