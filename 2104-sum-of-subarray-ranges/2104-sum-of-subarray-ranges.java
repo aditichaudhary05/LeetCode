@@ -1,13 +1,17 @@
 class Solution {
+
     public long subArrayRanges(int[] nums) {
 
+        return sumSubarrayMaximums(nums) - sumSubarrayMinimums(nums);
+    }
+
+    // Sum of Subarray Minimums
+    public long sumSubarrayMinimums(int[] nums) {
+
         int n = nums.length;
-
         Stack<Integer> stack = new Stack<>();
-        long maxSum = 0;
-        long minSum = 0;
+        long sum = 0;
 
-        // Calculate sum of subarray minimums
         for (int i = 0; i <= n; i++) {
 
             while (!stack.isEmpty() &&
@@ -21,15 +25,22 @@ class Solution {
                 long leftCount = mid - left;
                 long rightCount = right - mid;
 
-                minSum += (long) nums[mid] * leftCount * rightCount;
+                sum += (long) nums[mid] * leftCount * rightCount;
             }
 
             stack.push(i);
         }
 
-        stack.clear();
+        return sum;
+    }
 
-        // Calculate sum of subarray maximums
+    // Sum of Subarray Maximums
+    public long sumSubarrayMaximums(int[] nums) {
+
+        int n = nums.length;
+        Stack<Integer> stack = new Stack<>();
+        long sum = 0;
+
         for (int i = 0; i <= n; i++) {
 
             while (!stack.isEmpty() &&
@@ -43,12 +54,12 @@ class Solution {
                 long leftCount = mid - left;
                 long rightCount = right - mid;
 
-                maxSum += (long) nums[mid] * leftCount * rightCount;
+                sum += (long) nums[mid] * leftCount * rightCount;
             }
 
             stack.push(i);
         }
 
-        return maxSum - minSum;
+        return sum;
     }
 }
