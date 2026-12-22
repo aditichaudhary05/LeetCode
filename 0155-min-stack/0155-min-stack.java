@@ -2,35 +2,50 @@ import java.util.*;
 
 class MinStack {
 
-    Stack<int[]> stack;
+    Deque<Long> stack;
+    long min;
 
     public MinStack() {
-        stack = new Stack<>();
+        stack = new ArrayDeque<>();
     }
 
     public void push(int val) {
 
-        int min;
-
         if (stack.isEmpty()) {
+            stack.push((long) val);
             min = val;
-        } else {
-            min = Math.min(val, stack.peek()[1]);
         }
-
-        stack.push(new int[]{val, min});
+        else if (val < min) {
+            stack.push(2L * val - min);
+            min = val;
+        }
+        else {
+            stack.push((long) val);
+        }
     }
 
     public void pop() {
-        stack.pop();
+
+        long x = stack.pop();
+
+        if (x < min) {
+            min = 2 * min - x;
+        }
     }
 
     public int top() {
-        return stack.peek()[0];
+
+        long x = stack.peek();
+
+        if (x < min) {
+            return (int) min;
+        }
+
+        return (int) x;
     }
 
     public int getMin() {
-        return stack.peek()[1];
+        return (int) min;
     }
 }
 /**
