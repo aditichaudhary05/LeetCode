@@ -2,32 +2,29 @@ import java.util.*;
 
 class StockSpanner {
 
-    ArrayList<Integer> prices;
+    Deque<int[]> stack;
+    int day;
 
     public StockSpanner() {
-        prices = new ArrayList<>();
+        stack = new ArrayDeque<>();
+        day = -1;
     }
 
     public int next(int price) {
 
-        prices.add(price);
+        day++;
 
-        int span = 0;
-
-        for (int i = prices.size() - 1; i >= 0; i--) {
-
-            if (prices.get(i) <= price) {
-                span++;
-            }
-            else {
-                break;
-            }
+        while (!stack.isEmpty() && stack.peek()[0] <= price) {
+            stack.pop();
         }
+
+        int span = stack.isEmpty() ? day + 1 : day - stack.peek()[1];
+
+        stack.push(new int[]{price, day});
 
         return span;
     }
 }
-
 /**
  * Your StockSpanner object will be instantiated and called as such:
  * StockSpanner obj = new StockSpanner();
