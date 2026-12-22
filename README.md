@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/aditichaudhary05/LeetCode/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/aditichaudhary05/LeetCode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/aditichaudhary05/LeetCode/tree/master/0735-asteroid-collision) |
+| [0844-backspace-string-compare](https://github.com/aditichaudhary05/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/aditichaudhary05/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aditichaudhary05/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Enumeration
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/aditichaudhary05/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/aditichaudhary05/LeetCode/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/aditichaudhary05/LeetCode/tree/master/0455-assign-cookies) |
+| [0844-backspace-string-compare](https://github.com/aditichaudhary05/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/aditichaudhary05/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/aditichaudhary05/LeetCode/tree/master/1768-merge-strings-alternately) |
@@ -414,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/aditichaudhary05/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0771-jewels-and-stones](https://github.com/aditichaudhary05/LeetCode/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/aditichaudhary05/LeetCode/tree/master/0796-rotate-string) |
+| [0844-backspace-string-compare](https://github.com/aditichaudhary05/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/aditichaudhary05/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/aditichaudhary05/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1189-maximum-number-of-balloons](https://github.com/aditichaudhary05/LeetCode/tree/master/1189-maximum-number-of-balloons) |
@@ -473,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/aditichaudhary05/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/aditichaudhary05/LeetCode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/aditichaudhary05/LeetCode/tree/master/0735-asteroid-collision) |
+| [0844-backspace-string-compare](https://github.com/aditichaudhary05/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/aditichaudhary05/LeetCode/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/aditichaudhary05/LeetCode/tree/master/0907-sum-of-subarray-minimums) |
 | [1021-remove-outermost-parentheses](https://github.com/aditichaudhary05/LeetCode/tree/master/1021-remove-outermost-parentheses) |
