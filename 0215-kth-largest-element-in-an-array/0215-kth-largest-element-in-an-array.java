@@ -3,14 +3,15 @@ class Solution {
         PriorityQueue<Integer> pq = new PriorityQueue<>();
 
         for (int num : nums) {
-            pq.offer(num);
-        }
-
-        while (pq.size() > k) {
-            pq.poll();
+            if (pq.size() < k) {
+                pq.offer(num);
+            }
+            else if (num > pq.peek()) {
+                pq.poll();
+                pq.offer(num);
+            }
         }
 
         return pq.peek();
-
     }
 }
