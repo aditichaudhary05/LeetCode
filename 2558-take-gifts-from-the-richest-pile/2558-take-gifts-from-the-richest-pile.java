@@ -8,18 +8,15 @@ class Solution {
 
         while (k > 0) {
             int max = pq.poll();
-
             int remaining = (int) Math.sqrt(max);
-
             pq.offer(remaining);
-
             k--;
         }
 
         long sum = 0;
 
-        while (!pq.isEmpty()) {
-            sum += pq.poll();
+        for (int num : pq) {
+            sum += num;
         }
 
         return sum;
