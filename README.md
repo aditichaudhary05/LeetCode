@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/aditichaudhary05/LeetCode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/aditichaudhary05/LeetCode/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/aditichaudhary05/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/aditichaudhary05/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/aditichaudhary05/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/aditichaudhary05/LeetCode/tree/master/0435-non-overlapping-intervals) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/aditichaudhary05/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/aditichaudhary05/LeetCode/tree/master/0290-word-pattern) |
+| [0347-top-k-frequent-elements](https://github.com/aditichaudhary05/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/aditichaudhary05/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/aditichaudhary05/LeetCode/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/aditichaudhary05/LeetCode/tree/master/0389-find-the-difference) |
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/aditichaudhary05/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/aditichaudhary05/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/aditichaudhary05/LeetCode/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/aditichaudhary05/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/aditichaudhary05/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/aditichaudhary05/LeetCode/tree/master/0389-find-the-difference) |
 | [0435-non-overlapping-intervals](https://github.com/aditichaudhary05/LeetCode/tree/master/0435-non-overlapping-intervals) |
@@ -348,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/aditichaudhary05/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aditichaudhary05/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0347-top-k-frequent-elements](https://github.com/aditichaudhary05/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0493-reverse-pairs](https://github.com/aditichaudhary05/LeetCode/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0912-sort-an-array) |
 ## Counting
@@ -355,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/aditichaudhary05/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/aditichaudhary05/LeetCode/tree/master/0229-majority-element-ii) |
+| [0347-top-k-frequent-elements](https://github.com/aditichaudhary05/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/aditichaudhary05/LeetCode/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/aditichaudhary05/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0621-task-scheduler](https://github.com/aditichaudhary05/LeetCode/tree/master/0621-task-scheduler) |
@@ -489,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/aditichaudhary05/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/aditichaudhary05/LeetCode/tree/master/0239-sliding-window-maximum) |
+| [0347-top-k-frequent-elements](https://github.com/aditichaudhary05/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/aditichaudhary05/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/aditichaudhary05/LeetCode/tree/master/0506-relative-ranks) |
 | [0621-task-scheduler](https://github.com/aditichaudhary05/LeetCode/tree/master/0621-task-scheduler) |
@@ -500,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/aditichaudhary05/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/aditichaudhary05/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0912-sort-an-array) |
 ## Stack
@@ -709,4 +716,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/aditichaudhary05/LeetCode/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
