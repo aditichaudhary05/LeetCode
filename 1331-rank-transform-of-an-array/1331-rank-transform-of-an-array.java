@@ -1,35 +1,25 @@
 class Solution {
     public int[] arrayRankTransform(int[] arr) {
 
-        PriorityQueue<int[]> pq = new PriorityQueue<>(
-            (a, b) -> Integer.compare(a[0], b[0])
-        );
+        int[] sorted = arr.clone();
+        Arrays.sort(sorted);
 
-        // Insert elements and their original indices
-        for (int i = 0; i < arr.length; i++) {
-            pq.offer(new int[]{arr[i], i});
-        }
+        HashMap<Integer, Integer> map = new HashMap<>();
 
-        int[] ans = new int[arr.length];
+        int rank = 1;
 
-        int rank = 0;
-        int prev = Integer.MIN_VALUE;
+        for (int i = 0; i < sorted.length; i++) {
 
-        while (!pq.isEmpty()) {
-
-            int[] curr = pq.poll();
-
-            int value = curr[0];
-            int index = curr[1];
-
-            if (value != prev) {
+            if (!map.containsKey(sorted[i])) {
+                map.put(sorted[i], rank);
                 rank++;
             }
-
-            ans[index] = rank;
-            prev = value;
         }
 
-        return ans;
+        for (int i = 0; i < arr.length; i++) {
+            arr[i] = map.get(arr[i]);
+        }
+
+        return arr;
     }
 }
