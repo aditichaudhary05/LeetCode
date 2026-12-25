@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/aditichaudhary05/LeetCode/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/aditichaudhary05/LeetCode/tree/master/0735-asteroid-collision) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/aditichaudhary05/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0846-hand-of-straights](https://github.com/aditichaudhary05/LeetCode/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/aditichaudhary05/LeetCode/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/aditichaudhary05/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/aditichaudhary05/LeetCode/tree/master/0904-fruit-into-baskets) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/aditichaudhary05/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/aditichaudhary05/LeetCode/tree/master/0621-task-scheduler) |
 | [0771-jewels-and-stones](https://github.com/aditichaudhary05/LeetCode/tree/master/0771-jewels-and-stones) |
+| [0846-hand-of-straights](https://github.com/aditichaudhary05/LeetCode/tree/master/0846-hand-of-straights) |
 | [0904-fruit-into-baskets](https://github.com/aditichaudhary05/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/aditichaudhary05/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/aditichaudhary05/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
@@ -326,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/aditichaudhary05/LeetCode/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/aditichaudhary05/LeetCode/tree/master/0506-relative-ranks) |
 | [0621-task-scheduler](https://github.com/aditichaudhary05/LeetCode/tree/master/0621-task-scheduler) |
+| [0846-hand-of-straights](https://github.com/aditichaudhary05/LeetCode/tree/master/0846-hand-of-straights) |
 | [0912-sort-an-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/aditichaudhary05/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1331-rank-transform-of-an-array](https://github.com/aditichaudhary05/LeetCode/tree/master/1331-rank-transform-of-an-array) |
@@ -462,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/aditichaudhary05/LeetCode/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/aditichaudhary05/LeetCode/tree/master/0621-task-scheduler) |
 | [0678-valid-parenthesis-string](https://github.com/aditichaudhary05/LeetCode/tree/master/0678-valid-parenthesis-string) |
+| [0846-hand-of-straights](https://github.com/aditichaudhary05/LeetCode/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/aditichaudhary05/LeetCode/tree/master/0860-lemonade-change) |
 | [1903-largest-odd-number-in-string](https://github.com/aditichaudhary05/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aditichaudhary05/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
