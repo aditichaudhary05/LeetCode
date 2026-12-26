@@ -16,12 +16,12 @@
 class Solution {
     public List<Integer> preorderTraversal(TreeNode root) {
         List<Integer> preorder = new ArrayList<>();
-        Stack<TreeNode> stack = new Stack<>();
 
         if (root == null) {
             return preorder;
         }
 
+        Stack<TreeNode> stack = new Stack<>();
         stack.push(root);
 
         while (!stack.isEmpty()) {
