@@ -22,12 +22,12 @@ class Solution {
             return result;
         }
 
-        // Column -> Row -> Values
-        TreeMap<Integer, TreeMap<Integer, PriorityQueue<Integer>>> map = new TreeMap<>();
+        List<int[]> nodes = new ArrayList<>();
 
         Queue<Pair> queue = new LinkedList<>();
         queue.offer(new Pair(root, 0, 0));
 
+        // BFS traversal
         while (!queue.isEmpty()) {
 
             Pair curr = queue.poll();
@@ -36,10 +36,7 @@ class Solution {
             int row = curr.row;
             int col = curr.col;
 
-            map.putIfAbsent(col, new TreeMap<>());
-            map.get(col).putIfAbsent(row, new PriorityQueue<>());
-
-            map.get(col).get(row).offer(node.val);
+            nodes.add(new int[]{col, row, node.val});
 
             if (node.left != null) {
                 queue.offer(new Pair(node.left, row + 1, col - 1));
@@ -50,24 +47,39 @@ class Solution {
             }
         }
 
-        // Extract values column by column
-        for (TreeMap<Integer, PriorityQueue<Integer>> rows : map.values()) {
+        // Sort by column, then row, then value
+        Collections.sort(nodes, (a, b) -> {
 
-            List<Integer> column = new ArrayList<>();
-
-            for (PriorityQueue<Integer> values : rows.values()) {
-
-                while (!values.isEmpty()) {
-                    column.add(values.poll());
-                }
+            if (a[0] != b[0]) {
+                return Integer.compare(a[0], b[0]);
             }
 
-            result.add(column);
+            if (a[1] != b[1]) {
+                return Integer.compare(a[1], b[1]);
+            }
+
+            return Integer.compare(a[2], b[2]);
+        });
+
+        // Group nodes by column
+        int prevCol = Integer.MIN_VALUE;
+
+        for (int[] node : nodes) {
+
+            int col = node[0];
+            int val = node[2];
+
+            if (col != prevCol) {
+                result.add(new ArrayList<>());
+                prevCol = col;
+            }
+
+            result.get(result.size() - 1).add(val);
         }
 
         return result;
     }
-    
+
     class Pair {
         TreeNode node;
         int row;
