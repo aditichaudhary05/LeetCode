@@ -30,16 +30,17 @@ class Solution {
         while (!queue.isEmpty()) {
 
             int size = queue.size();
-            int[] row = new int[size];
+            LinkedList<Integer> row = new LinkedList<>();
 
             for (int i = 0; i < size; i++) {
 
                 TreeNode node = queue.poll();
 
-                // Find the position to fill the node's value
-                int index = leftToRight ? i : (size - 1 - i);
-
-                row[index] = node.val;
+                if (leftToRight) {
+                    row.addLast(node.val);
+                } else {
+                    row.addFirst(node.val);
+                }
 
                 if (node.left != null) {
                     queue.offer(node.left);
@@ -50,17 +51,8 @@ class Solution {
                 }
             }
 
-            // Convert array into a List
-            List<Integer> level = new ArrayList<>();
-
-            for (int val : row) {
-                level.add(val);
-            }
-
-            // Reverse direction for the next level
+            result.add(row);
             leftToRight = !leftToRight;
-
-            result.add(level);
         }
 
         return result;
