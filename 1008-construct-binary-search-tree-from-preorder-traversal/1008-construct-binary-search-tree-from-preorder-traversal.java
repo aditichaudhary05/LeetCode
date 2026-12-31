@@ -1,0 +1,45 @@
+/**
+ * Definition for a binary tree node.
+ * public class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode() {}
+ *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int val, TreeNode left, TreeNode right) {
+ *         this.val = val;
+ *         this.left = left;
+ *         this.right = right;
+ *     }
+ * }
+ */
+class Solution {
+    public TreeNode bstFromPreorder(int[] preorder) {
+        return build(preorder, 0, preorder.length - 1);
+    }
+
+    public TreeNode build(int[] preorder, int start, int end) {
+
+        // Base case
+        if (start > end) {
+            return null;
+        }
+
+        // First element becomes the root
+        TreeNode root = new TreeNode(preorder[start]);
+
+        // Find the first element greater than root
+        int i = start + 1;
+
+        while (i <= end && preorder[i] < preorder[start]) {
+            i++;
+        }
+
+        // Construct left and right subtrees
+        root.left = build(preorder, start + 1, i - 1);
+
+        root.right = build(preorder, i, end);
+
+        return root;
+    }
+}
