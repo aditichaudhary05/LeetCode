@@ -9,6 +9,7 @@ class Solution {
         // }
         // return dp[nums.length - 1];
 
+        // SPACE OPTIMIZATION CODE:
         int n = nums.length;
 
         if(n == 1) return nums[0];
