@@ -1,5 +1,6 @@
 class Solution {
     public int climbStairs(int n) {
+        // MEMOIZATION APPROACH:
         // int[] dp = new int[n + 1];
 
         // dp[0] = 1;
@@ -10,6 +11,8 @@ class Solution {
         // }
 
         // return dp[n];
+
+        //SPACE OPTIMIZATION:
         if(n <= 2) return n;
 
         int prev = 2;
